@@ -33,10 +33,7 @@
 			 * Disable RS485 on DVKv2 because DE/RE# line is an MCA_IO
 			 * that cannot be toggled in interrupt context.
 			 */
-			/delete-property/linux,rs485-enabled-at-boot-time;
-			/delete-property/digi,rts-gpio;
-			pinctrl-names = "default";
-			pinctrl-0 = <&pinctrl_uart3>;
+			status = "disabled";
 		};
 	};
 };
